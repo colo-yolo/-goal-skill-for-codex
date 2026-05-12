@@ -1,0 +1,24 @@
+{
+  "skill_name": "codex-goal-refiner",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我把这个粗略需求变成适合 /goal 的指令：我想让 Codex 给我的 React 项目加一个暗色模式，最好别把现有样式搞乱。",
+      "expected_output": "A Chinese goal-ready prompt with objective, deliverables, requirements, verification steps, boundaries around existing styles, and stop conditions.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Turn this into a Codex goal: fix the flaky export test and make sure we don't hide the real bug.",
+      "expected_output": "An English /goal objective that requires reproducing the flaky test, identifying root cause, adding or preserving regression coverage, running verification, and reporting evidence.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我以后会给 Codex 一句话，比如“整理一下论文引用”，我希望它能追问必要信息，但不要一直问问题，能默认就默认。请把这句话变成标准 goal。",
+      "expected_output": "A Chinese refined goal that includes assumptions, limited clarifying questions, citation deliverables, quality requirements, verification/audit steps, and completion criteria.",
+      "files": []
+    }
+  ]
+}
+
